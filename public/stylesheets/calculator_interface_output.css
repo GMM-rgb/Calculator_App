@@ -1,0 +1,11 @@
+#ResultOutputFrame {
+
+}
+
+.fraction {
+    display: flex;
+    flex: 1 1 auto;
+    align-items: baseline;
+    justify-content: center;
+    flex-direction: column;
+}
